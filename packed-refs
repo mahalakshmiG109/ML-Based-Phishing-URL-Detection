@@ -1,0 +1,20 @@
+# pack-refs with: peeled fully-peeled sorted 
+78566b9538e74c9247b4734e1443ba1a4642115e refs/remotes/origin/Extension-automation
+9a51de296d9809edd6c6c50b58b91461b1618fda refs/remotes/origin/codex/clarify-project-docs
+2e03eaad4d77f8dad20ba7662a0233d5e13691b8 refs/remotes/origin/codex/link-phishguard-prerelease
+740123a470f3a470c18beadf8f9dbc38c05c37fa refs/remotes/origin/codex/release-v1.0.0-rc.1
+c5443c9c01cc2590621352eb00941c4cbc735527 refs/remotes/origin/codex/source-only-v1.0.0-rc.1
+f21770b3a9d3c7328400fcc9070a848c0e39c433 refs/remotes/origin/dep
+d8fc539a6a7bd12d7220f1d807b54b7ffcfd438b refs/remotes/origin/feat-extension
+69e915d99d90b5d0c839260b2d68ed9a3a08f8ac refs/remotes/origin/feat/frontend
+a31fcf9f30bc59dd45ca4d0cd1964954959a9dfa refs/remotes/origin/fix-docs
+623c2d3f9b0f040624e9f15936114cdcab9b3438 refs/remotes/origin/fix-frontend
+cd5b73517a2823721ca107f7f8f8d057a8dc48e3 refs/remotes/origin/fix-model
+4f23c4322e71fce96dcd3ca97c196d8c3b073359 refs/remotes/origin/fix-ui
+49f2fcaa91ca48d1707174f9c42154967c1a8cdd refs/remotes/origin/hotfix-webapp
+b7411d3e278af6724b398510f4753c6508d9b843 refs/remotes/origin/initial
+ab793ab895b1742682ee65d67863342adbff8f89 refs/remotes/origin/main
+498b6c70f224395d0fd3cba96b1c89b205afbcb1 refs/remotes/origin/open-source-readiness
+ce1fa47a0676470465c4171c2db20a8fdb38af24 refs/remotes/origin/safe
+4846d46b28d4900f84599af6d0ce138dbf756f6c refs/remotes/origin/updated-Model
+a3e10ecb955409179ec0362c8ad32938e26e6aad refs/tags/v1.0.0-rc.1
