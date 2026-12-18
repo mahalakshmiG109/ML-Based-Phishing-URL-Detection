@@ -1,5 +1,3 @@
-importScripts('scanner.js');
-
 const activeScans = new Map();
 
 function updateWarningModal(url, visible) {
